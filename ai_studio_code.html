@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WhoFlix | Time Lord Originals</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="navbar" id="navbar">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/b/b9/Doctor_Who_blue_logo.svg" alt="Logo" class="logo">
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="#">The Doctors</a>
+            <a href="#">Monsters</a>
+            <a href="#">New Clips</a>
+        </nav>
+    </header>
+
+    <!-- The Billboard: JS will pick a random video for here -->
+    <section class="billboard" id="billboard-bg">
+        <div class="billboard-content">
+            <h1 class="title" id="billboard-title">Loading...</h1>
+            <p class="description" id="billboard-desc"></p>
+            <div class="billboard-buttons">
+                <button class="play-btn" id="billboard-play-btn">▶ Play</button>
+                <button class="info-btn">ⓘ More Info</button>
+            </div>
+        </div>
+        <div class="billboard-overlay"></div>
+    </section>
+
+    <main class="content-rows">
+        <div class="row">
+            <h2>Recommended for You</h2>
+            <div class="row-posters" id="video-row">
+                <!-- JS will generate posters here -->
+            </div>
+        </div>
+    </main>
+
+    <!-- Video Modal Player -->
+    <div id="videoModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal()">&times;</span>
+            <iframe id="youtube-player" src="" frameborder="0" allowfullscreen></iframe>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
